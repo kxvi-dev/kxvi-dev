@@ -9,6 +9,8 @@ On my GitHub, you’ll find projects, experiments, and work in progress.
 
 [🌐 Visit kxvi.nl](https://kxvi.nl)
 
+![Discord status](https://statusbanner.com/banner/minimal-dark/982651004724076564.png?animatedAvatar=1&radius=21&showUsername=1)
+
 </div>
 
 ---
